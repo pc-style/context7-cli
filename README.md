@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **Archive pending (scheduled 2026-08-16).** This superseded repository will be
+> archived once repository administration permission is available. Do not start new
+> work here. Active development moved to [`pc-style/ctx7-cli`](https://github.com/pc-style/ctx7-cli);
+> clone that repository and use its `main` branch for future changes.
+>
+> This repository was the earlier Gemini-based prototype and is being retired because
+> the successor has a more complete, deterministic CLI. Its source, generated examples,
+> and original Git history remain preserved here. They were not copied into the successor,
+> and this notice does not grant or imply a repository-wide license.
+
 # Context7 Documentation Fetcher
 
 This CLI tool fetches documentation for a given library using the Context7 API, parses it into categorized files using the Gemini API, and saves them to a structured directory.
